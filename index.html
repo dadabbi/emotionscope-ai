@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EmotionScope AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>EmotionScope AI</h1>
+
+<div class="status">
+● AI Emotion Engine Online
+</div>
+
+<textarea
+id="chat"
+placeholder="대화 내용을 입력하세요..."
+></textarea>
+
+<button onclick="analyzeChat()">
+Analyze Conversation
+</button>
+
+<p id="loadingText"></p>
+
+<div class="result-box" id="resultBox">
+
+<h2>Analysis Result</h2>
+<h3>Analysis Confidence</h3>
+<p id="confidenceLevel"></p>
+
+<h3>Communication Profile</h3>
+<p id="profileText"></p>
+
+<h3>Detected Keywords</h3>
+<p id="keywordText"></p>
+
+<h3>Stress Indicator</h3>
+<p id="stressText"></p>
+<div class="score">
+
+<p>긍정도 <span id="positiveText"></span></p>
+
+<div class="bar">
+<div id="positiveBar"></div>
+</div>
+
+</div>
+
+<div class="score">
+
+<p>공감 능력 <span id="empathyText"></span></p>
+
+<div class="bar">
+<div id="empathyBar"></div>
+</div>
+
+</div>
+
+<div class="score">
+
+<p>대화 참여도 <span id="engageText"></span></p>
+
+<div class="bar">
+<div id="engageBar"></div>
+</div>
+
+</div>
+
+<div class="score">
+
+<p>감정 안정성 <span id="stableText"></span></p>
+
+<div class="bar">
+<div id="stableBar"></div>
+</div>
+
+</div>
+
+<div class="feedback">
+<p id="feedbackText"></p>
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
